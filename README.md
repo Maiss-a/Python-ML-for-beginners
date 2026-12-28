@@ -1,7 +1,7 @@
 
 # **Introduction to Python & Machine Learning**
 This notebook contains a complete introductory course on Python, Google Colab, and essential libraries for machine learning.
-##** Essential Python Libraries**
+## ** Essential Python Libraries**
 
 **A library** is a toolbox written by other programmers that we load using *import*. the most importatnt libraries:
 
