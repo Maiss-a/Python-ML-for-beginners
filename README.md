@@ -1,18 +1,8 @@
 
 # **Introduction to Python & Machine Learning**
 This notebook contains a complete introductory course on Python, Google Colab, and essential libraries for machine learning.
-## ** Essential Python Libraries**
 
-**A library** is a toolbox written by other programmers that we load using *import*. the most importatnt libraries:
-
-**NumPy (np):**  Fast numerical arrays and math operations behind the scenes.
-
-**Pandas (pd):**  Loads CSV files and organizes data into labeled tables called DataFrames like excel sheets.
-
-**Matplotlib (plt):**  Draws charts, histograms, and scatter plots to help us see patterns in data.
-
-**Scikit-learn (sklearn):** contain ready-made functions using in machine learning like split data, train models, and measure accuracy.
-# Python & Machine Learning for Beginners 🐍🤖
+# Python & Machine Learning for Beginners 
 
 Welcome to **Python-ML-for-beginners**! This repository is a hands-on, step-by-step introductory course designed to take you from writing your first lines of Python in Google Colab to building and visualizing your very first machine learning models.
 
@@ -20,7 +10,7 @@ No prior machine learning experience is required—just curiosity and a web brow
 
 ---
 
-## 📚 Course Structure
+##  Course Structure
 
 The course is organized into four progressive Jupyter Notebooks. You can run them directly in your browser using **Google Colab** (no local installation needed).
 
